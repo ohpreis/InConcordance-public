@@ -1,0 +1,22 @@
+# Runtime / local env (never commit)
+.DS_Store
+.env
+.venv/
+node_modules/
+dist/
+__pycache__/
+*.pyc
+
+# Local data & user projects
+data/*.sqlite
+data/*.sqlite-*
+sample-projects/
+
+# Editor / IDE (optional local)
+.vscode/
+.idea/
+
+# Safety net: private strategy docs must never land in this repo
+docs/hosting-pricing-strategy.md
+docs/marketing-website-brief.md
+docs/citation-workflows-plan.md

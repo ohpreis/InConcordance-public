@@ -1,0 +1,5 @@
+# InConcordance / Research Tool — Python 3.10+
+fastapi==0.124.2
+uvicorn[standard]==0.38.0
+httpx==0.28.1
+pydantic==2.12.5

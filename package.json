@@ -1,0 +1,29 @@
+{
+  "name": "inconcordance",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "InConcordance — research in concordance with your sources",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "start": "node scripts/start.mjs",
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "api": "node scripts/run-api.mjs",
+    "api:reload": "node scripts/run-api.mjs --reload",
+    "dev:all": "concurrently -n api,vue -c cyan,green \"npm run api:reload\" \"npm run dev\""
+  },
+  "dependencies": {
+    "@vitejs/plugin-vue": "^6.0.1",
+    "vite": "^7.2.6",
+    "vue": "^3.5.24",
+    "lucide-vue-next": "^0.555.0"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
