@@ -74,4 +74,4 @@ Projects, libraries, and exports live in **folders you control**. Metadata and L
 
 ## License
 
-See repository license file (add if not yet present).
+MIT — see [LICENSE](./LICENSE).
